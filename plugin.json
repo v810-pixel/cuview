@@ -1,0 +1,12 @@
+{
+  "name": "cuview",
+  "displayName": "cuview — Windows Computer Use",
+  "version": "2.2.0",
+  "description": "Fast, low-context Windows Computer Use MCP server & plugin for Google Antigravity on top of agent-desktop: zero-image-token UIA tree mode, downscaled JPEG numbered screenshots, combined act+observe (after='table'|'full'), auto-physical twin clicks, and a multi-monitor diffused blue-glow overlay with physical Esc cancellation.",
+  "skills": ["cuview"],
+  "suggestedPrompts": [
+    "List open desktop windows with cuview_windows and focus Notepad",
+    "Observe the active window in fast table mode and click Save",
+    "Launch Notepad with cuview_launch, type a note, and verify the diff"
+  ]
+}

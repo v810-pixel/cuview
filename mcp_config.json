@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "cuview": {
+      "command": "python",
+      "args": [
+        "-u",
+        "./src/cuview.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      },
+      "timeoutSeconds": 600,
+      "tools": {
+        "cuview_windows": {
+          "eager": true
+        },
+        "cuview_observe": {
+          "eager": true
+        }
+      }
+    }
+  }
+}
